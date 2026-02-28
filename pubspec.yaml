@@ -1,0 +1,24 @@
+name: humancounting
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/assets/istockphoto-1976099664-612x612.jpg
+    - lib/assets/vilkasss-ai-generated-8894581_1280.jpg
+    - lib/assets/Screenshot 2026-02-20 152050.png
+    - lib/assets/haninabz-woman-8439000_1920.png
